@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: shima-store
+    runtime: docker
+    plan: free
+    autoDeployTrigger: off
+    healthCheckPath: /
